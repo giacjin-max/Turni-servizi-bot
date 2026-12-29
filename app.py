@@ -18,7 +18,7 @@ app = Flask(__name__)
 scheduler.add_job(
     sender.send,
     "cron",
-    day_of_week="tue",
+    day_of_week="mon",
     hour=11,
     minute=0,
     timezone="Europe/Rome"
